@@ -1,4 +1,4 @@
-package leetcode.medium.array;
+package leetcodeMedium.medium.array;
 
 public class NextPermutation {
     public void nextPermutation(int[] nums){

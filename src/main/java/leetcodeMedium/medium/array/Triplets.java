@@ -1,4 +1,4 @@
-package leetcode.medium.array;
+package leetcodeMedium.medium.array;
 
 import java.util.HashMap;
 

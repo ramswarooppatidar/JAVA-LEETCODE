@@ -1,4 +1,4 @@
-package leetcode.medium.string;
+package leetcodeMedium.medium.string;
 
 public class RemoveAllOccurance {
     public static String removeAllOccurance(String s, String part){
